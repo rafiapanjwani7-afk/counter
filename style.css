@@ -1,0 +1,80 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url("https://cdn.wallpapersafari.com/37/80/1RSDmV.png") no-repeat;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+}
+.counter-card {
+    width: 320px;
+    text-align: center;
+    padding: 2rem;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+h1 {
+    margin-bottom: 1rem;
+    font-size: 2.5rem;
+    color: #333;
+     margin-bottom: 1.5rem;
+    font-size: 2.3rem;
+    letter-spacing: 1px;
+     color: #ffffff;
+    text-shadow: 0 0 12px rgba(255,255,255,0.6);
+
+}
+
+.counter-card button {
+    padding: 10px 20px;
+    font-size: 1.8rem;
+    border: none;
+    background-color: #4cAF50;
+    color: white;
+    width: 60px;
+    border-radius: 10px;
+    transition: 0.2s;
+    cursor: pointer;
+     background: linear-gradient(135deg, #4CAF50, #2e7d32);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: all 0.25s ease;
+}
+
+.counter-card span {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0 1rem;
+    min-width: 3rem;
+    text-align: center;
+     color: #ffffff;
+    text-shadow: 0 0 12px rgba(255,255,255,0.6);
+}
+
+.counter-card button:hover {
+        background: linear-gradient(135deg, #66BB6A, #388E3C);
+     transform: translateY(-1px) scale(1.00);
+}
+
+.counter-card button:active {
+    background-color: #ccc;
+     transform: scale(0.65);
+}
+
+.counter-card button:focus {
+    outline: none;
+    box-shadow: 0 0 5px #aaa;
+}
+
+.reset {
+    background-color: #f44336 !important;
+    background: linear-gradient(135deg, #ff5252, #c62828) !important;
+    border-radius: 10px;
+    width: 110px !important;
+    padding: 10px 20px;
+    margin-top: 1rem;
+}
